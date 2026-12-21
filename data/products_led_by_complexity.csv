@@ -1,0 +1,1173 @@
+year,complexity_quartile,leader_region,products_led,products_total
+1962,1 simplest,Europe,57,129
+1962,1 simplest,Japan,19,129
+1962,1 simplest,Rest of world,16,129
+1962,1 simplest,United States,37,129
+1962,2,Europe,73,128
+1962,2,Japan,14,128
+1962,2,Rest of world,1,128
+1962,2,United States,40,128
+1962,3,Europe,76,129
+1962,3,Japan,13,129
+1962,3,Rest of world,4,129
+1962,3,United States,36,129
+1962,4 most complex,Europe,79,127
+1962,4 most complex,Japan,2,127
+1962,4 most complex,United States,46,127
+1963,1 simplest,Europe,55,129
+1963,1 simplest,Japan,13,129
+1963,1 simplest,Rest of world,28,129
+1963,1 simplest,United States,33,129
+1963,2,Europe,83,128
+1963,2,Japan,13,128
+1963,2,Rest of world,5,128
+1963,2,United States,27,128
+1963,3,Europe,87,128
+1963,3,Japan,8,128
+1963,3,Rest of world,3,128
+1963,3,United States,30,128
+1963,4 most complex,Europe,81,128
+1963,4 most complex,Japan,4,128
+1963,4 most complex,United States,43,128
+1964,1 simplest,Europe,56,130
+1964,1 simplest,Japan,11,130
+1964,1 simplest,Rest of world,31,130
+1964,1 simplest,United States,32,130
+1964,2,Europe,75,127
+1964,2,Japan,12,127
+1964,2,Rest of world,3,127
+1964,2,United States,37,127
+1964,3,Europe,66,128
+1964,3,Japan,18,128
+1964,3,Rest of world,3,128
+1964,3,United States,41,128
+1964,4 most complex,Europe,80,128
+1964,4 most complex,Japan,1,128
+1964,4 most complex,Rest of world,2,128
+1964,4 most complex,United States,45,128
+1965,1 simplest,Europe,54,129
+1965,1 simplest,Japan,8,129
+1965,1 simplest,Rest of world,30,129
+1965,1 simplest,United States,37,129
+1965,2,Europe,65,128
+1965,2,Japan,20,128
+1965,2,Rest of world,2,128
+1965,2,United States,41,128
+1965,3,Europe,66,128
+1965,3,Japan,16,128
+1965,3,Rest of world,1,128
+1965,3,United States,45,128
+1965,4 most complex,Europe,83,128
+1965,4 most complex,Japan,9,128
+1965,4 most complex,United States,36,128
+1966,1 simplest,Europe,51,129
+1966,1 simplest,Japan,14,129
+1966,1 simplest,Rest of world,26,129
+1966,1 simplest,United States,38,129
+1966,2,Europe,72,129
+1966,2,Japan,11,129
+1966,2,Rest of world,3,129
+1966,2,United States,43,129
+1966,3,Europe,58,127
+1966,3,Japan,24,127
+1966,3,Rest of world,1,127
+1966,3,United States,44,127
+1966,4 most complex,Europe,72,128
+1966,4 most complex,Japan,13,128
+1966,4 most complex,United States,43,128
+1967,1 simplest,Europe,56,129
+1967,1 simplest,Japan,13,129
+1967,1 simplest,Rest of world,28,129
+1967,1 simplest,United States,32,129
+1967,2,Europe,71,128
+1967,2,Japan,13,128
+1967,2,Rest of world,4,128
+1967,2,United States,40,128
+1967,3,Europe,64,128
+1967,3,Japan,20,128
+1967,3,Rest of world,3,128
+1967,3,United States,41,128
+1967,4 most complex,Europe,84,128
+1967,4 most complex,Japan,15,128
+1967,4 most complex,United States,29,128
+1968,1 simplest,Europe,61,129
+1968,1 simplest,Japan,11,129
+1968,1 simplest,Rest of world,33,129
+1968,1 simplest,United States,24,129
+1968,2,Europe,69,130
+1968,2,Japan,13,130
+1968,2,Rest of world,3,130
+1968,2,United States,45,130
+1968,3,Europe,65,126
+1968,3,Japan,23,126
+1968,3,Rest of world,2,126
+1968,3,United States,36,126
+1968,4 most complex,Europe,81,128
+1968,4 most complex,Japan,16,128
+1968,4 most complex,United States,31,128
+1969,1 simplest,Europe,59,129
+1969,1 simplest,Japan,8,129
+1969,1 simplest,Rest of world,31,129
+1969,1 simplest,United States,31,129
+1969,2,Europe,72,128
+1969,2,Japan,22,128
+1969,2,Rest of world,4,128
+1969,2,United States,30,128
+1969,3,Europe,70,128
+1969,3,Japan,21,128
+1969,3,Rest of world,3,128
+1969,3,United States,34,128
+1969,4 most complex,Europe,87,128
+1969,4 most complex,Japan,12,128
+1969,4 most complex,United States,29,128
+1970,1 simplest,Europe,62,129
+1970,1 simplest,Japan,8,129
+1970,1 simplest,Rest of world,34,129
+1970,1 simplest,United States,25,129
+1970,2,Europe,74,128
+1970,2,Japan,27,128
+1970,2,Rest of world,2,128
+1970,2,United States,25,128
+1970,3,Europe,67,128
+1970,3,Japan,20,128
+1970,3,Rest of world,3,128
+1970,3,United States,38,128
+1970,4 most complex,Europe,82,128
+1970,4 most complex,Japan,8,128
+1970,4 most complex,United States,38,128
+1971,1 simplest,Europe,55,129
+1971,1 simplest,Japan,11,129
+1971,1 simplest,Rest of world,37,129
+1971,1 simplest,United States,26,129
+1971,2,Europe,85,129
+1971,2,Japan,19,129
+1971,2,Rest of world,5,129
+1971,2,United States,20,129
+1971,3,Europe,75,127
+1971,3,Japan,17,127
+1971,3,Rest of world,2,127
+1971,3,United States,33,127
+1971,4 most complex,Europe,82,128
+1971,4 most complex,Japan,14,128
+1971,4 most complex,United States,32,128
+1972,1 simplest,China,2,129
+1972,1 simplest,Europe,60,129
+1972,1 simplest,Japan,11,129
+1972,1 simplest,Rest of world,32,129
+1972,1 simplest,United States,24,129
+1972,2,China,1,128
+1972,2,Europe,85,128
+1972,2,Japan,21,128
+1972,2,Rest of world,3,128
+1972,2,United States,18,128
+1972,3,Europe,72,128
+1972,3,Japan,20,128
+1972,3,Rest of world,2,128
+1972,3,United States,34,128
+1972,4 most complex,Europe,90,128
+1972,4 most complex,Japan,10,128
+1972,4 most complex,United States,28,128
+1973,1 simplest,China,5,129
+1973,1 simplest,Europe,57,129
+1973,1 simplest,Japan,8,129
+1973,1 simplest,Rest of world,36,129
+1973,1 simplest,United States,23,129
+1973,2,China,1,128
+1973,2,Europe,92,128
+1973,2,Japan,15,128
+1973,2,Rest of world,4,128
+1973,2,United States,16,128
+1973,3,China,1,128
+1973,3,Europe,73,128
+1973,3,Japan,18,128
+1973,3,Rest of world,1,128
+1973,3,United States,35,128
+1973,4 most complex,Europe,94,128
+1973,4 most complex,Japan,10,128
+1973,4 most complex,United States,24,128
+1974,1 simplest,China,4,129
+1974,1 simplest,Europe,62,129
+1974,1 simplest,Japan,6,129
+1974,1 simplest,Rest of world,35,129
+1974,1 simplest,United States,22,129
+1974,2,China,1,129
+1974,2,Europe,81,129
+1974,2,Japan,19,129
+1974,2,Rest of world,5,129
+1974,2,United States,23,129
+1974,3,China,1,127
+1974,3,Europe,77,127
+1974,3,Japan,17,127
+1974,3,Rest of world,1,127
+1974,3,United States,31,127
+1974,4 most complex,Europe,80,128
+1974,4 most complex,Japan,10,128
+1974,4 most complex,United States,38,128
+1975,1 simplest,China,2,129
+1975,1 simplest,Europe,59,129
+1975,1 simplest,Japan,9,129
+1975,1 simplest,Rest of world,31,129
+1975,1 simplest,United States,28,129
+1975,2,Europe,74,128
+1975,2,Japan,23,128
+1975,2,Rest of world,5,128
+1975,2,United States,26,128
+1975,3,China,1,128
+1975,3,Europe,77,128
+1975,3,Japan,14,128
+1975,3,Rest of world,2,128
+1975,3,United States,34,128
+1975,4 most complex,Europe,87,128
+1975,4 most complex,Japan,9,128
+1975,4 most complex,United States,32,128
+1976,1 simplest,China,3,129
+1976,1 simplest,Europe,61,129
+1976,1 simplest,Japan,11,129
+1976,1 simplest,Rest of world,35,129
+1976,1 simplest,United States,19,129
+1976,2,Europe,80,129
+1976,2,Japan,19,129
+1976,2,Rest of world,5,129
+1976,2,United States,25,129
+1976,3,China,1,129
+1976,3,Europe,73,129
+1976,3,Japan,19,129
+1976,3,Rest of world,1,129
+1976,3,United States,35,129
+1976,4 most complex,Europe,88,129
+1976,4 most complex,Japan,9,129
+1976,4 most complex,United States,32,129
+1977,1 simplest,China,3,129
+1977,1 simplest,Europe,62,129
+1977,1 simplest,Japan,9,129
+1977,1 simplest,Rest of world,41,129
+1977,1 simplest,United States,14,129
+1977,2,Europe,81,129
+1977,2,Japan,17,129
+1977,2,Rest of world,3,129
+1977,2,United States,28,129
+1977,3,China,1,129
+1977,3,Europe,70,129
+1977,3,Japan,25,129
+1977,3,Rest of world,2,129
+1977,3,United States,31,129
+1977,4 most complex,Europe,87,129
+1977,4 most complex,Japan,18,129
+1977,4 most complex,United States,24,129
+1978,1 simplest,China,5,130
+1978,1 simplest,Europe,65,130
+1978,1 simplest,Japan,7,130
+1978,1 simplest,Rest of world,34,130
+1978,1 simplest,United States,19,130
+1978,2,China,1,128
+1978,2,Europe,81,128
+1978,2,Japan,15,128
+1978,2,Rest of world,7,128
+1978,2,United States,24,128
+1978,3,Europe,74,129
+1978,3,Japan,24,129
+1978,3,Rest of world,4,129
+1978,3,United States,27,129
+1978,4 most complex,Europe,80,129
+1978,4 most complex,Japan,20,129
+1978,4 most complex,Rest of world,1,129
+1978,4 most complex,United States,28,129
+1979,1 simplest,China,6,129
+1979,1 simplest,Europe,63,129
+1979,1 simplest,Japan,5,129
+1979,1 simplest,Rest of world,36,129
+1979,1 simplest,United States,19,129
+1979,2,China,3,129
+1979,2,Europe,80,129
+1979,2,Japan,12,129
+1979,2,Rest of world,6,129
+1979,2,United States,28,129
+1979,3,Europe,85,129
+1979,3,Japan,22,129
+1979,3,Rest of world,5,129
+1979,3,United States,17,129
+1979,4 most complex,Europe,86,129
+1979,4 most complex,Japan,9,129
+1979,4 most complex,United States,34,129
+1980,1 simplest,China,6,129
+1980,1 simplest,Europe,69,129
+1980,1 simplest,Japan,10,129
+1980,1 simplest,Rest of world,26,129
+1980,1 simplest,United States,18,129
+1980,2,China,3,129
+1980,2,Europe,65,129
+1980,2,Japan,19,129
+1980,2,Rest of world,10,129
+1980,2,United States,32,129
+1980,3,Europe,79,129
+1980,3,Japan,26,129
+1980,3,Rest of world,2,129
+1980,3,United States,22,129
+1980,4 most complex,Europe,79,129
+1980,4 most complex,Japan,12,129
+1980,4 most complex,Rest of world,1,129
+1980,4 most complex,United States,37,129
+1981,1 simplest,China,8,129
+1981,1 simplest,Europe,57,129
+1981,1 simplest,Japan,11,129
+1981,1 simplest,Rest of world,32,129
+1981,1 simplest,United States,21,129
+1981,2,China,2,129
+1981,2,Europe,67,129
+1981,2,Japan,23,129
+1981,2,Rest of world,8,129
+1981,2,United States,29,129
+1981,3,China,2,129
+1981,3,Europe,62,129
+1981,3,Japan,30,129
+1981,3,Rest of world,4,129
+1981,3,United States,31,129
+1981,4 most complex,Europe,62,129
+1981,4 most complex,Japan,28,129
+1981,4 most complex,Rest of world,1,129
+1981,4 most complex,United States,38,129
+1982,1 simplest,China,8,129
+1982,1 simplest,Europe,60,129
+1982,1 simplest,Japan,5,129
+1982,1 simplest,Rest of world,34,129
+1982,1 simplest,United States,22,129
+1982,2,China,2,129
+1982,2,Europe,73,129
+1982,2,Japan,25,129
+1982,2,Rest of world,7,129
+1982,2,United States,22,129
+1982,3,China,1,129
+1982,3,Europe,67,129
+1982,3,Japan,30,129
+1982,3,Rest of world,6,129
+1982,3,United States,25,129
+1982,4 most complex,Europe,70,129
+1982,4 most complex,Japan,19,129
+1982,4 most complex,Rest of world,2,129
+1982,4 most complex,United States,38,129
+1983,1 simplest,China,7,129
+1983,1 simplest,Europe,54,129
+1983,1 simplest,Japan,8,129
+1983,1 simplest,Rest of world,38,129
+1983,1 simplest,United States,22,129
+1983,2,China,3,129
+1983,2,Europe,67,129
+1983,2,Japan,29,129
+1983,2,Rest of world,8,129
+1983,2,United States,22,129
+1983,3,China,1,129
+1983,3,Europe,65,129
+1983,3,Japan,30,129
+1983,3,Rest of world,5,129
+1983,3,United States,28,129
+1983,4 most complex,Europe,69,129
+1983,4 most complex,Japan,28,129
+1983,4 most complex,Rest of world,3,129
+1983,4 most complex,United States,29,129
+1984,1 simplest,China,8,129
+1984,1 simplest,Europe,49,129
+1984,1 simplest,Japan,7,129
+1984,1 simplest,Rest of world,38,129
+1984,1 simplest,United States,27,129
+1984,2,China,1,130
+1984,2,Europe,64,130
+1984,2,Japan,31,130
+1984,2,Rest of world,15,130
+1984,2,United States,19,130
+1984,3,China,2,128
+1984,3,Europe,59,128
+1984,3,Japan,35,128
+1984,3,Rest of world,8,128
+1984,3,United States,24,128
+1984,4 most complex,Europe,61,129
+1984,4 most complex,Japan,33,129
+1984,4 most complex,Rest of world,5,129
+1984,4 most complex,United States,30,129
+1985,1 simplest,China,8,129
+1985,1 simplest,Europe,53,129
+1985,1 simplest,Japan,9,129
+1985,1 simplest,Rest of world,46,129
+1985,1 simplest,United States,13,129
+1985,2,China,3,130
+1985,2,Europe,69,130
+1985,2,Japan,30,130
+1985,2,Rest of world,8,130
+1985,2,United States,20,130
+1985,3,China,1,128
+1985,3,Europe,71,128
+1985,3,Japan,27,128
+1985,3,Rest of world,7,128
+1985,3,United States,22,128
+1985,4 most complex,Europe,64,129
+1985,4 most complex,Japan,31,129
+1985,4 most complex,Rest of world,9,129
+1985,4 most complex,United States,25,129
+1986,1 simplest,China,8,129
+1986,1 simplest,Europe,60,129
+1986,1 simplest,Japan,7,129
+1986,1 simplest,Rest of world,41,129
+1986,1 simplest,United States,13,129
+1986,2,China,2,129
+1986,2,Europe,75,129
+1986,2,Japan,24,129
+1986,2,Rest of world,12,129
+1986,2,United States,16,129
+1986,3,China,1,129
+1986,3,Europe,78,129
+1986,3,Japan,28,129
+1986,3,Rest of world,5,129
+1986,3,United States,17,129
+1986,4 most complex,Europe,80,129
+1986,4 most complex,Japan,31,129
+1986,4 most complex,Rest of world,4,129
+1986,4 most complex,United States,14,129
+1987,1 simplest,China,10,129
+1987,1 simplest,Europe,60,129
+1987,1 simplest,Japan,9,129
+1987,1 simplest,Rest of world,41,129
+1987,1 simplest,United States,9,129
+1987,2,China,4,129
+1987,2,Europe,81,129
+1987,2,Japan,15,129
+1987,2,Rest of world,15,129
+1987,2,United States,14,129
+1987,3,China,1,129
+1987,3,Europe,89,129
+1987,3,Japan,24,129
+1987,3,Rest of world,4,129
+1987,3,United States,11,129
+1987,4 most complex,Europe,73,129
+1987,4 most complex,Japan,36,129
+1987,4 most complex,Rest of world,5,129
+1987,4 most complex,United States,15,129
+1988,1 simplest,China,12,129
+1988,1 simplest,Europe,54,129
+1988,1 simplest,Japan,2,129
+1988,1 simplest,Rest of world,42,129
+1988,1 simplest,United States,19,129
+1988,2,China,4,129
+1988,2,Europe,76,129
+1988,2,Japan,19,129
+1988,2,Rest of world,14,129
+1988,2,United States,16,129
+1988,3,China,3,129
+1988,3,Europe,72,129
+1988,3,Japan,31,129
+1988,3,Rest of world,5,129
+1988,3,United States,18,129
+1988,4 most complex,Europe,73,129
+1988,4 most complex,Japan,34,129
+1988,4 most complex,Rest of world,2,129
+1988,4 most complex,United States,20,129
+1989,1 simplest,China,14,129
+1989,1 simplest,Europe,52,129
+1989,1 simplest,Japan,4,129
+1989,1 simplest,Rest of world,43,129
+1989,1 simplest,United States,16,129
+1989,2,China,4,129
+1989,2,Europe,78,129
+1989,2,Japan,13,129
+1989,2,Rest of world,13,129
+1989,2,United States,21,129
+1989,3,China,4,129
+1989,3,Europe,67,129
+1989,3,Japan,33,129
+1989,3,Rest of world,6,129
+1989,3,United States,19,129
+1989,4 most complex,Europe,74,129
+1989,4 most complex,Japan,26,129
+1989,4 most complex,Rest of world,4,129
+1989,4 most complex,United States,25,129
+1990,1 simplest,China,14,129
+1990,1 simplest,Europe,53,129
+1990,1 simplest,Japan,4,129
+1990,1 simplest,Rest of world,41,129
+1990,1 simplest,United States,17,129
+1990,2,China,3,129
+1990,2,Europe,83,129
+1990,2,Japan,11,129
+1990,2,Rest of world,15,129
+1990,2,United States,17,129
+1990,3,China,3,129
+1990,3,Europe,71,129
+1990,3,Japan,30,129
+1990,3,Rest of world,7,129
+1990,3,United States,18,129
+1990,4 most complex,Europe,79,129
+1990,4 most complex,Japan,22,129
+1990,4 most complex,Rest of world,4,129
+1990,4 most complex,United States,24,129
+1991,1 simplest,China,18,129
+1991,1 simplest,Europe,43,129
+1991,1 simplest,Japan,3,129
+1991,1 simplest,Rest of world,48,129
+1991,1 simplest,United States,17,129
+1991,2,China,5,129
+1991,2,Europe,76,129
+1991,2,Japan,15,129
+1991,2,Rest of world,12,129
+1991,2,United States,21,129
+1991,3,China,2,129
+1991,3,Europe,70,129
+1991,3,Japan,33,129
+1991,3,Rest of world,4,129
+1991,3,United States,20,129
+1991,4 most complex,China,1,129
+1991,4 most complex,Europe,66,129
+1991,4 most complex,Japan,29,129
+1991,4 most complex,Rest of world,2,129
+1991,4 most complex,United States,31,129
+1992,1 simplest,China,25,129
+1992,1 simplest,Europe,41,129
+1992,1 simplest,Japan,5,129
+1992,1 simplest,Rest of world,42,129
+1992,1 simplest,United States,16,129
+1992,2,China,4,129
+1992,2,Europe,69,129
+1992,2,Japan,22,129
+1992,2,Rest of world,16,129
+1992,2,United States,18,129
+1992,3,China,1,129
+1992,3,Europe,65,129
+1992,3,Japan,30,129
+1992,3,Rest of world,7,129
+1992,3,United States,26,129
+1992,4 most complex,Europe,71,129
+1992,4 most complex,Japan,27,129
+1992,4 most complex,Rest of world,3,129
+1992,4 most complex,United States,28,129
+1993,1 simplest,China,32,129
+1993,1 simplest,Europe,30,129
+1993,1 simplest,Japan,8,129
+1993,1 simplest,Rest of world,33,129
+1993,1 simplest,United States,26,129
+1993,2,China,4,129
+1993,2,Europe,59,129
+1993,2,Japan,19,129
+1993,2,Rest of world,23,129
+1993,2,United States,24,129
+1993,3,China,5,129
+1993,3,Europe,55,129
+1993,3,Japan,32,129
+1993,3,Rest of world,8,129
+1993,3,United States,29,129
+1993,4 most complex,Europe,55,129
+1993,4 most complex,Japan,34,129
+1993,4 most complex,Rest of world,6,129
+1993,4 most complex,United States,34,129
+1994,1 simplest,China,40,129
+1994,1 simplest,Europe,32,129
+1994,1 simplest,Japan,5,129
+1994,1 simplest,Rest of world,30,129
+1994,1 simplest,United States,22,129
+1994,2,China,11,129
+1994,2,Europe,61,129
+1994,2,Japan,16,129
+1994,2,Rest of world,17,129
+1994,2,United States,24,129
+1994,3,China,4,129
+1994,3,Europe,52,129
+1994,3,Japan,33,129
+1994,3,Rest of world,8,129
+1994,3,United States,32,129
+1994,4 most complex,China,1,129
+1994,4 most complex,Europe,56,129
+1994,4 most complex,Japan,36,129
+1994,4 most complex,Rest of world,6,129
+1994,4 most complex,United States,30,129
+1995,1 simplest,China,39,129
+1995,1 simplest,Europe,37,129
+1995,1 simplest,Japan,6,129
+1995,1 simplest,Rest of world,29,129
+1995,1 simplest,United States,18,129
+1995,2,China,12,131
+1995,2,Europe,67,131
+1995,2,Japan,13,131
+1995,2,Rest of world,19,131
+1995,2,United States,20,131
+1995,3,China,4,128
+1995,3,Europe,49,128
+1995,3,Japan,34,128
+1995,3,Rest of world,9,128
+1995,3,United States,32,128
+1995,4 most complex,Europe,57,128
+1995,4 most complex,Japan,34,128
+1995,4 most complex,Rest of world,6,128
+1995,4 most complex,United States,31,128
+1996,1 simplest,China,44,130
+1996,1 simplest,Europe,42,130
+1996,1 simplest,Japan,5,130
+1996,1 simplest,Rest of world,25,130
+1996,1 simplest,United States,14,130
+1996,2,China,8,128
+1996,2,Europe,61,128
+1996,2,Japan,11,128
+1996,2,Rest of world,18,128
+1996,2,United States,30,128
+1996,3,China,5,129
+1996,3,Europe,57,129
+1996,3,Japan,28,129
+1996,3,Rest of world,4,129
+1996,3,United States,35,129
+1996,4 most complex,Europe,49,129
+1996,4 most complex,Japan,34,129
+1996,4 most complex,Rest of world,15,129
+1996,4 most complex,United States,31,129
+1997,1 simplest,China,49,129
+1997,1 simplest,Europe,23,129
+1997,1 simplest,Japan,7,129
+1997,1 simplest,Rest of world,26,129
+1997,1 simplest,United States,24,129
+1997,2,China,15,129
+1997,2,Europe,57,129
+1997,2,Japan,10,129
+1997,2,Rest of world,12,129
+1997,2,United States,35,129
+1997,3,China,3,129
+1997,3,Europe,39,129
+1997,3,Japan,27,129
+1997,3,Rest of world,12,129
+1997,3,United States,48,129
+1997,4 most complex,China,1,129
+1997,4 most complex,Europe,49,129
+1997,4 most complex,Japan,24,129
+1997,4 most complex,Rest of world,8,129
+1997,4 most complex,United States,47,129
+1998,1 simplest,China,51,129
+1998,1 simplest,Europe,29,129
+1998,1 simplest,Japan,4,129
+1998,1 simplest,Rest of world,21,129
+1998,1 simplest,United States,24,129
+1998,2,China,11,129
+1998,2,Europe,59,129
+1998,2,Japan,11,129
+1998,2,Rest of world,13,129
+1998,2,United States,35,129
+1998,3,China,7,129
+1998,3,Europe,48,129
+1998,3,Japan,20,129
+1998,3,Rest of world,9,129
+1998,3,United States,45,129
+1998,4 most complex,Europe,53,129
+1998,4 most complex,Japan,18,129
+1998,4 most complex,Rest of world,6,129
+1998,4 most complex,United States,52,129
+1999,1 simplest,China,47,129
+1999,1 simplest,Europe,28,129
+1999,1 simplest,Japan,3,129
+1999,1 simplest,Rest of world,24,129
+1999,1 simplest,United States,27,129
+1999,2,China,15,129
+1999,2,Europe,48,129
+1999,2,Japan,16,129
+1999,2,Rest of world,22,129
+1999,2,United States,28,129
+1999,3,China,6,129
+1999,3,Europe,50,129
+1999,3,Japan,20,129
+1999,3,Rest of world,9,129
+1999,3,United States,44,129
+1999,4 most complex,China,2,129
+1999,4 most complex,Europe,47,129
+1999,4 most complex,Japan,23,129
+1999,4 most complex,Rest of world,7,129
+1999,4 most complex,United States,50,129
+2000,1 simplest,China,49,129
+2000,1 simplest,Europe,25,129
+2000,1 simplest,Japan,3,129
+2000,1 simplest,Rest of world,21,129
+2000,1 simplest,United States,31,129
+2000,2,China,20,129
+2000,2,Europe,42,129
+2000,2,Japan,18,129
+2000,2,Rest of world,18,129
+2000,2,United States,31,129
+2000,3,China,10,129
+2000,3,Europe,33,129
+2000,3,Japan,26,129
+2000,3,Rest of world,10,129
+2000,3,United States,50,129
+2000,4 most complex,China,4,129
+2000,4 most complex,Europe,40,129
+2000,4 most complex,Japan,24,129
+2000,4 most complex,Rest of world,9,129
+2000,4 most complex,United States,52,129
+2001,1 simplest,China,42,129
+2001,1 simplest,Europe,28,129
+2001,1 simplest,Japan,4,129
+2001,1 simplest,Rest of world,24,129
+2001,1 simplest,United States,31,129
+2001,2,China,27,129
+2001,2,Europe,53,129
+2001,2,Japan,15,129
+2001,2,Rest of world,12,129
+2001,2,United States,22,129
+2001,3,China,12,129
+2001,3,Europe,40,129
+2001,3,Japan,17,129
+2001,3,Rest of world,9,129
+2001,3,United States,51,129
+2001,4 most complex,China,7,129
+2001,4 most complex,Europe,47,129
+2001,4 most complex,Japan,15,129
+2001,4 most complex,Rest of world,13,129
+2001,4 most complex,United States,47,129
+2002,1 simplest,China,47,129
+2002,1 simplest,Europe,32,129
+2002,1 simplest,Japan,5,129
+2002,1 simplest,Rest of world,21,129
+2002,1 simplest,United States,24,129
+2002,2,China,29,129
+2002,2,Europe,50,129
+2002,2,Japan,13,129
+2002,2,Rest of world,17,129
+2002,2,United States,20,129
+2002,3,China,10,129
+2002,3,Europe,50,129
+2002,3,Japan,21,129
+2002,3,Rest of world,9,129
+2002,3,United States,39,129
+2002,4 most complex,China,10,129
+2002,4 most complex,Europe,56,129
+2002,4 most complex,Japan,14,129
+2002,4 most complex,Rest of world,10,129
+2002,4 most complex,United States,39,129
+2003,1 simplest,China,49,130
+2003,1 simplest,Europe,37,130
+2003,1 simplest,Japan,4,130
+2003,1 simplest,Rest of world,19,130
+2003,1 simplest,United States,21,130
+2003,2,China,35,128
+2003,2,Europe,52,128
+2003,2,Japan,12,128
+2003,2,Rest of world,12,128
+2003,2,United States,17,128
+2003,3,China,16,129
+2003,3,Europe,60,129
+2003,3,Japan,22,129
+2003,3,Rest of world,6,129
+2003,3,United States,25,129
+2003,4 most complex,China,12,129
+2003,4 most complex,Europe,57,129
+2003,4 most complex,Japan,17,129
+2003,4 most complex,Rest of world,14,129
+2003,4 most complex,United States,29,129
+2004,1 simplest,China,54,129
+2004,1 simplest,Europe,36,129
+2004,1 simplest,Japan,4,129
+2004,1 simplest,Rest of world,24,129
+2004,1 simplest,United States,11,129
+2004,2,China,37,129
+2004,2,Europe,56,129
+2004,2,Japan,14,129
+2004,2,Rest of world,11,129
+2004,2,United States,11,129
+2004,3,China,18,129
+2004,3,Europe,72,129
+2004,3,Japan,17,129
+2004,3,Rest of world,5,129
+2004,3,United States,17,129
+2004,4 most complex,China,19,129
+2004,4 most complex,Europe,57,129
+2004,4 most complex,Japan,18,129
+2004,4 most complex,Rest of world,11,129
+2004,4 most complex,United States,24,129
+2005,1 simplest,China,55,129
+2005,1 simplest,Europe,37,129
+2005,1 simplest,Japan,5,129
+2005,1 simplest,Rest of world,19,129
+2005,1 simplest,United States,13,129
+2005,2,China,42,129
+2005,2,Europe,54,129
+2005,2,Japan,13,129
+2005,2,Rest of world,9,129
+2005,2,United States,11,129
+2005,3,China,28,129
+2005,3,Europe,57,129
+2005,3,Japan,16,129
+2005,3,Rest of world,7,129
+2005,3,United States,21,129
+2005,4 most complex,China,22,129
+2005,4 most complex,Europe,66,129
+2005,4 most complex,Japan,15,129
+2005,4 most complex,Rest of world,7,129
+2005,4 most complex,United States,19,129
+2006,1 simplest,China,62,129
+2006,1 simplest,Europe,24,129
+2006,1 simplest,Japan,6,129
+2006,1 simplest,Rest of world,14,129
+2006,1 simplest,United States,23,129
+2006,2,China,43,129
+2006,2,Europe,54,129
+2006,2,Japan,10,129
+2006,2,Rest of world,11,129
+2006,2,United States,11,129
+2006,3,China,32,129
+2006,3,Europe,61,129
+2006,3,Japan,14,129
+2006,3,Rest of world,4,129
+2006,3,United States,18,129
+2006,4 most complex,China,26,129
+2006,4 most complex,Europe,60,129
+2006,4 most complex,Japan,13,129
+2006,4 most complex,Rest of world,9,129
+2006,4 most complex,United States,21,129
+2007,1 simplest,China,67,129
+2007,1 simplest,Europe,23,129
+2007,1 simplest,Japan,4,129
+2007,1 simplest,Rest of world,16,129
+2007,1 simplest,United States,19,129
+2007,2,China,55,129
+2007,2,Europe,48,129
+2007,2,Japan,10,129
+2007,2,Rest of world,5,129
+2007,2,United States,11,129
+2007,3,China,45,130
+2007,3,Europe,52,130
+2007,3,Japan,10,130
+2007,3,Rest of world,5,130
+2007,3,United States,18,130
+2007,4 most complex,China,29,128
+2007,4 most complex,Europe,69,128
+2007,4 most complex,Japan,8,128
+2007,4 most complex,Rest of world,5,128
+2007,4 most complex,United States,17,128
+2008,1 simplest,China,67,129
+2008,1 simplest,Europe,24,129
+2008,1 simplest,Japan,4,129
+2008,1 simplest,Rest of world,18,129
+2008,1 simplest,United States,16,129
+2008,2,China,59,129
+2008,2,Europe,42,129
+2008,2,Japan,9,129
+2008,2,Rest of world,5,129
+2008,2,United States,14,129
+2008,3,China,48,129
+2008,3,Europe,57,129
+2008,3,Japan,10,129
+2008,3,Rest of world,1,129
+2008,3,United States,13,129
+2008,4 most complex,China,36,129
+2008,4 most complex,Europe,65,129
+2008,4 most complex,Japan,5,129
+2008,4 most complex,Rest of world,9,129
+2008,4 most complex,United States,14,129
+2009,1 simplest,China,58,129
+2009,1 simplest,Europe,21,129
+2009,1 simplest,Japan,5,129
+2009,1 simplest,Rest of world,24,129
+2009,1 simplest,United States,21,129
+2009,2,China,56,130
+2009,2,Europe,47,130
+2009,2,Japan,8,130
+2009,2,Rest of world,8,130
+2009,2,United States,11,130
+2009,3,China,44,128
+2009,3,Europe,55,128
+2009,3,Japan,9,128
+2009,3,Rest of world,7,128
+2009,3,United States,13,128
+2009,4 most complex,China,41,129
+2009,4 most complex,Europe,61,129
+2009,4 most complex,Japan,1,129
+2009,4 most complex,Rest of world,12,129
+2009,4 most complex,United States,14,129
+2010,1 simplest,China,65,129
+2010,1 simplest,Europe,23,129
+2010,1 simplest,Japan,3,129
+2010,1 simplest,Rest of world,22,129
+2010,1 simplest,United States,16,129
+2010,2,China,58,129
+2010,2,Europe,41,129
+2010,2,Japan,6,129
+2010,2,Rest of world,11,129
+2010,2,United States,13,129
+2010,3,China,43,129
+2010,3,Europe,50,129
+2010,3,Japan,16,129
+2010,3,Rest of world,4,129
+2010,3,United States,16,129
+2010,4 most complex,China,45,129
+2010,4 most complex,Europe,47,129
+2010,4 most complex,Japan,14,129
+2010,4 most complex,Rest of world,11,129
+2010,4 most complex,United States,12,129
+2011,1 simplest,China,70,129
+2011,1 simplest,Europe,22,129
+2011,1 simplest,Japan,3,129
+2011,1 simplest,Rest of world,25,129
+2011,1 simplest,United States,9,129
+2011,2,China,59,129
+2011,2,Europe,42,129
+2011,2,Japan,6,129
+2011,2,Rest of world,9,129
+2011,2,United States,13,129
+2011,3,China,54,129
+2011,3,Europe,39,129
+2011,3,Japan,12,129
+2011,3,Rest of world,7,129
+2011,3,United States,17,129
+2011,4 most complex,China,47,129
+2011,4 most complex,Europe,52,129
+2011,4 most complex,Japan,11,129
+2011,4 most complex,Rest of world,9,129
+2011,4 most complex,United States,10,129
+2012,1 simplest,China,70,130
+2012,1 simplest,Europe,17,130
+2012,1 simplest,Japan,3,130
+2012,1 simplest,Rest of world,25,130
+2012,1 simplest,United States,15,130
+2012,2,China,62,129
+2012,2,Europe,32,129
+2012,2,Japan,7,129
+2012,2,Rest of world,12,129
+2012,2,United States,16,129
+2012,3,China,53,128
+2012,3,Europe,41,128
+2012,3,Japan,6,128
+2012,3,Rest of world,8,128
+2012,3,United States,20,128
+2012,4 most complex,China,54,129
+2012,4 most complex,Europe,43,129
+2012,4 most complex,Japan,12,129
+2012,4 most complex,Rest of world,9,129
+2012,4 most complex,United States,11,129
+2013,1 simplest,China,73,129
+2013,1 simplest,Europe,14,129
+2013,1 simplest,Japan,3,129
+2013,1 simplest,Rest of world,25,129
+2013,1 simplest,United States,14,129
+2013,2,China,65,129
+2013,2,Europe,36,129
+2013,2,Japan,4,129
+2013,2,Rest of world,12,129
+2013,2,United States,12,129
+2013,3,China,61,129
+2013,3,Europe,36,129
+2013,3,Japan,4,129
+2013,3,Rest of world,6,129
+2013,3,United States,22,129
+2013,4 most complex,China,55,129
+2013,4 most complex,Europe,47,129
+2013,4 most complex,Japan,7,129
+2013,4 most complex,Rest of world,7,129
+2013,4 most complex,United States,13,129
+2014,1 simplest,China,72,129
+2014,1 simplest,Europe,15,129
+2014,1 simplest,Japan,3,129
+2014,1 simplest,Rest of world,22,129
+2014,1 simplest,United States,17,129
+2014,2,China,74,129
+2014,2,Europe,29,129
+2014,2,Japan,6,129
+2014,2,Rest of world,11,129
+2014,2,United States,9,129
+2014,3,China,64,129
+2014,3,Europe,38,129
+2014,3,Japan,2,129
+2014,3,Rest of world,8,129
+2014,3,United States,17,129
+2014,4 most complex,China,54,129
+2014,4 most complex,Europe,51,129
+2014,4 most complex,Japan,8,129
+2014,4 most complex,Rest of world,7,129
+2014,4 most complex,United States,9,129
+2015,1 simplest,China,75,129
+2015,1 simplest,Europe,13,129
+2015,1 simplest,Japan,2,129
+2015,1 simplest,Rest of world,19,129
+2015,1 simplest,United States,20,129
+2015,2,China,78,130
+2015,2,Europe,26,130
+2015,2,Japan,3,130
+2015,2,Rest of world,14,130
+2015,2,United States,9,130
+2015,3,China,65,128
+2015,3,Europe,32,128
+2015,3,Japan,5,128
+2015,3,Rest of world,9,128
+2015,3,United States,17,128
+2015,4 most complex,China,64,129
+2015,4 most complex,Europe,38,129
+2015,4 most complex,Japan,5,129
+2015,4 most complex,Rest of world,7,129
+2015,4 most complex,United States,15,129
+2016,1 simplest,China,78,129
+2016,1 simplest,Europe,16,129
+2016,1 simplest,Japan,2,129
+2016,1 simplest,Rest of world,16,129
+2016,1 simplest,United States,17,129
+2016,2,China,69,130
+2016,2,Europe,30,130
+2016,2,Japan,5,130
+2016,2,Rest of world,15,130
+2016,2,United States,11,130
+2016,3,China,69,128
+2016,3,Europe,34,128
+2016,3,Japan,8,128
+2016,3,Rest of world,7,128
+2016,3,United States,10,128
+2016,4 most complex,China,57,129
+2016,4 most complex,Europe,46,129
+2016,4 most complex,Japan,9,129
+2016,4 most complex,Rest of world,8,129
+2016,4 most complex,United States,9,129
+2017,1 simplest,China,75,129
+2017,1 simplest,Europe,13,129
+2017,1 simplest,Japan,2,129
+2017,1 simplest,Rest of world,21,129
+2017,1 simplest,United States,18,129
+2017,2,China,75,129
+2017,2,Europe,29,129
+2017,2,Japan,5,129
+2017,2,Rest of world,15,129
+2017,2,United States,5,129
+2017,3,China,71,129
+2017,3,Europe,35,129
+2017,3,Japan,5,129
+2017,3,Rest of world,8,129
+2017,3,United States,10,129
+2017,4 most complex,China,60,129
+2017,4 most complex,Europe,44,129
+2017,4 most complex,Japan,9,129
+2017,4 most complex,Rest of world,9,129
+2017,4 most complex,United States,7,129
+2018,1 simplest,China,75,129
+2018,1 simplest,Europe,16,129
+2018,1 simplest,Japan,2,129
+2018,1 simplest,Rest of world,20,129
+2018,1 simplest,United States,16,129
+2018,2,China,76,129
+2018,2,Europe,26,129
+2018,2,Japan,5,129
+2018,2,Rest of world,11,129
+2018,2,United States,11,129
+2018,3,China,68,129
+2018,3,Europe,38,129
+2018,3,Japan,3,129
+2018,3,Rest of world,7,129
+2018,3,United States,13,129
+2018,4 most complex,China,61,129
+2018,4 most complex,Europe,43,129
+2018,4 most complex,Japan,10,129
+2018,4 most complex,Rest of world,10,129
+2018,4 most complex,United States,5,129
+2019,1 simplest,China,69,129
+2019,1 simplest,Europe,20,129
+2019,1 simplest,Japan,1,129
+2019,1 simplest,Rest of world,23,129
+2019,1 simplest,United States,16,129
+2019,2,China,81,130
+2019,2,Europe,19,130
+2019,2,Japan,7,130
+2019,2,Rest of world,15,130
+2019,2,United States,8,130
+2019,3,China,67,128
+2019,3,Europe,41,128
+2019,3,Japan,2,128
+2019,3,Rest of world,8,128
+2019,3,United States,10,128
+2019,4 most complex,China,65,129
+2019,4 most complex,Europe,37,129
+2019,4 most complex,Japan,8,129
+2019,4 most complex,Rest of world,10,129
+2019,4 most complex,United States,9,129
+2020,1 simplest,China,83,129
+2020,1 simplest,Europe,13,129
+2020,1 simplest,Japan,1,129
+2020,1 simplest,Rest of world,17,129
+2020,1 simplest,United States,15,129
+2020,2,China,85,130
+2020,2,Europe,20,130
+2020,2,Japan,4,130
+2020,2,Rest of world,12,130
+2020,2,United States,9,130
+2020,3,China,70,128
+2020,3,Europe,36,128
+2020,3,Japan,4,128
+2020,3,Rest of world,9,128
+2020,3,United States,9,128
+2020,4 most complex,China,64,129
+2020,4 most complex,Europe,42,129
+2020,4 most complex,Japan,5,129
+2020,4 most complex,Rest of world,10,129
+2020,4 most complex,United States,8,129
+2021,1 simplest,China,80,130
+2021,1 simplest,Europe,13,130
+2021,1 simplest,Japan,1,130
+2021,1 simplest,Rest of world,21,130
+2021,1 simplest,United States,15,130
+2021,2,China,82,128
+2021,2,Europe,22,128
+2021,2,Japan,3,128
+2021,2,Rest of world,13,128
+2021,2,United States,8,128
+2021,3,China,78,129
+2021,3,Europe,31,129
+2021,3,Japan,4,129
+2021,3,Rest of world,9,129
+2021,3,United States,7,129
+2021,4 most complex,China,66,129
+2021,4 most complex,Europe,39,129
+2021,4 most complex,Japan,7,129
+2021,4 most complex,Rest of world,10,129
+2021,4 most complex,United States,7,129
+2022,1 simplest,China,85,129
+2022,1 simplest,Europe,13,129
+2022,1 simplest,Rest of world,21,129
+2022,1 simplest,United States,10,129
+2022,2,China,92,129
+2022,2,Europe,14,129
+2022,2,Japan,3,129
+2022,2,Rest of world,11,129
+2022,2,United States,9,129
+2022,3,China,84,129
+2022,3,Europe,25,129
+2022,3,Japan,3,129
+2022,3,Rest of world,6,129
+2022,3,United States,11,129
+2022,4 most complex,China,77,129
+2022,4 most complex,Europe,29,129
+2022,4 most complex,Japan,4,129
+2022,4 most complex,Rest of world,10,129
+2022,4 most complex,United States,9,129
+2023,1 simplest,China,77,129
+2023,1 simplest,Europe,14,129
+2023,1 simplest,Japan,1,129
+2023,1 simplest,Rest of world,23,129
+2023,1 simplest,United States,14,129
+2023,2,China,84,129
+2023,2,Europe,17,129
+2023,2,Japan,5,129
+2023,2,Rest of world,9,129
+2023,2,United States,14,129
+2023,3,China,91,129
+2023,3,Europe,24,129
+2023,3,Japan,1,129
+2023,3,Rest of world,6,129
+2023,3,United States,7,129
+2023,4 most complex,China,73,129
+2023,4 most complex,Europe,35,129
+2023,4 most complex,Japan,3,129
+2023,4 most complex,Rest of world,9,129
+2023,4 most complex,United States,9,129
+2024,1 simplest,China,79,129
+2024,1 simplest,Europe,17,129
+2024,1 simplest,Japan,2,129
+2024,1 simplest,Rest of world,17,129
+2024,1 simplest,United States,14,129
+2024,2,China,86,129
+2024,2,Europe,17,129
+2024,2,Japan,1,129
+2024,2,Rest of world,14,129
+2024,2,United States,11,129
+2024,3,China,91,129
+2024,3,Europe,19,129
+2024,3,Japan,1,129
+2024,3,Rest of world,9,129
+2024,3,United States,9,129
+2024,4 most complex,China,82,129
+2024,4 most complex,Europe,24,129
+2024,4 most complex,Japan,3,129
+2024,4 most complex,Rest of world,9,129
+2024,4 most complex,United States,11,129

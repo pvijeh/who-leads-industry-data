@@ -1,0 +1,227 @@
+year,country,share_pct,source
+1750,China,32.8,Bairoch 1982
+1800,China,33.3,Bairoch 1982
+1830,China,29.8,Bairoch 1982
+1860,China,19.7,Bairoch 1982
+1880,China,12.5,Bairoch 1982
+1900,China,6.2,Bairoch 1982
+1913,China,3.6,Bairoch 1982
+1928,China,3.4,Bairoch 1982
+1938,China,3.1,Bairoch 1982
+1953,China,2.3,Bairoch 1982
+1963,China,3.5,Bairoch 1982
+1973,China,3.9,Bairoch 1982
+1980,China,5.0,Bairoch 1982
+2004,China,8.5,World Bank NV.IND.MANF.CD
+2005,China,9.4,World Bank NV.IND.MANF.CD
+2006,China,10.5,World Bank NV.IND.MANF.CD
+2007,China,12.0,World Bank NV.IND.MANF.CD
+2008,China,14.3,World Bank NV.IND.MANF.CD
+2009,China,17.1,World Bank NV.IND.MANF.CD
+2010,China,18.0,World Bank NV.IND.MANF.CD
+2011,China,20.2,World Bank NV.IND.MANF.CD
+2012,China,22.0,World Bank NV.IND.MANF.CD
+2013,China,23.6,World Bank NV.IND.MANF.CD
+2014,China,24.8,World Bank NV.IND.MANF.CD
+2015,China,25.9,World Bank NV.IND.MANF.CD
+2016,China,25.4,World Bank NV.IND.MANF.CD
+2017,China,26.1,World Bank NV.IND.MANF.CD
+2018,China,27.2,World Bank NV.IND.MANF.CD
+2019,China,27.2,World Bank NV.IND.MANF.CD
+2020,China,28.1,World Bank NV.IND.MANF.CD
+2021,China,30.2,World Bank NV.IND.MANF.CD
+2022,China,29.1,World Bank NV.IND.MANF.CD
+2023,China,27.4,World Bank NV.IND.MANF.CD
+2024,China,27.4,World Bank NV.IND.MANF.CD
+1997,European Union,22.2,World Bank NV.IND.MANF.CD
+1998,European Union,23.6,World Bank NV.IND.MANF.CD
+1999,European Union,22.5,World Bank NV.IND.MANF.CD
+2000,European Union,20.3,World Bank NV.IND.MANF.CD
+2001,European Union,21.6,World Bank NV.IND.MANF.CD
+2002,European Union,22.7,World Bank NV.IND.MANF.CD
+2003,European Union,24.5,World Bank NV.IND.MANF.CD
+2004,European Union,25.0,World Bank NV.IND.MANF.CD
+2005,European Union,24.0,World Bank NV.IND.MANF.CD
+2006,European Union,23.6,World Bank NV.IND.MANF.CD
+2007,European Union,24.4,World Bank NV.IND.MANF.CD
+2008,European Union,24.0,World Bank NV.IND.MANF.CD
+2009,European Union,21.6,World Bank NV.IND.MANF.CD
+2010,European Union,19.7,World Bank NV.IND.MANF.CD
+2011,European Union,19.5,World Bank NV.IND.MANF.CD
+2012,European Union,17.5,World Bank NV.IND.MANF.CD
+2013,European Union,17.8,World Bank NV.IND.MANF.CD
+2014,European Union,17.9,World Bank NV.IND.MANF.CD
+2015,European Union,16.8,World Bank NV.IND.MANF.CD
+2016,European Union,17.2,World Bank NV.IND.MANF.CD
+2017,European Union,17.0,World Bank NV.IND.MANF.CD
+2018,European Union,17.1,World Bank NV.IND.MANF.CD
+2019,European Union,16.7,World Bank NV.IND.MANF.CD
+2020,European Union,16.5,World Bank NV.IND.MANF.CD
+2021,European Union,16.0,World Bank NV.IND.MANF.CD
+2022,European Union,15.5,World Bank NV.IND.MANF.CD
+2023,European Union,16.6,World Bank NV.IND.MANF.CD
+2024,European Union,16.6,World Bank NV.IND.MANF.CD
+1750,Germany,2.9,Bairoch 1982
+1800,Germany,3.5,Bairoch 1982
+1830,Germany,3.5,Bairoch 1982
+1860,Germany,4.9,Bairoch 1982
+1880,Germany,8.5,Bairoch 1982
+1900,Germany,13.2,Bairoch 1982
+1913,Germany,14.8,Bairoch 1982
+1928,Germany,11.6,Bairoch 1982
+1938,Germany,12.7,Bairoch 1982
+1953,Germany,5.9,Bairoch 1982
+1963,Germany,6.4,Bairoch 1982
+1973,Germany,5.9,Bairoch 1982
+1980,Germany,5.3,Bairoch 1982
+1997,Germany,7.2,World Bank NV.IND.MANF.CD
+1998,Germany,7.6,World Bank NV.IND.MANF.CD
+1999,Germany,7.2,World Bank NV.IND.MANF.CD
+2000,Germany,6.4,World Bank NV.IND.MANF.CD
+2001,Germany,6.8,World Bank NV.IND.MANF.CD
+2002,Germany,6.9,World Bank NV.IND.MANF.CD
+2003,Germany,7.6,World Bank NV.IND.MANF.CD
+2004,Germany,7.7,World Bank NV.IND.MANF.CD
+2005,Germany,7.3,World Bank NV.IND.MANF.CD
+2006,Germany,7.3,World Bank NV.IND.MANF.CD
+2007,Germany,7.5,World Bank NV.IND.MANF.CD
+2008,Germany,7.3,World Bank NV.IND.MANF.CD
+2009,Germany,6.4,World Bank NV.IND.MANF.CD
+2010,Germany,6.3,World Bank NV.IND.MANF.CD
+2011,Germany,6.4,World Bank NV.IND.MANF.CD
+2012,Germany,5.9,World Bank NV.IND.MANF.CD
+2013,Germany,6.1,World Bank NV.IND.MANF.CD
+2014,Germany,6.2,World Bank NV.IND.MANF.CD
+2015,Germany,5.6,World Bank NV.IND.MANF.CD
+2016,Germany,5.8,World Bank NV.IND.MANF.CD
+2017,Germany,5.7,World Bank NV.IND.MANF.CD
+2018,Germany,5.6,World Bank NV.IND.MANF.CD
+2019,Germany,5.4,World Bank NV.IND.MANF.CD
+2020,Germany,5.4,World Bank NV.IND.MANF.CD
+2021,Germany,5.0,World Bank NV.IND.MANF.CD
+2022,Germany,4.7,World Bank NV.IND.MANF.CD
+2023,Germany,5.1,World Bank NV.IND.MANF.CD
+2024,Germany,5.1,World Bank NV.IND.MANF.CD
+1750,Japan,3.8,Bairoch 1982
+1800,Japan,3.5,Bairoch 1982
+1830,Japan,2.8,Bairoch 1982
+1860,Japan,2.6,Bairoch 1982
+1880,Japan,2.4,Bairoch 1982
+1900,Japan,2.4,Bairoch 1982
+1913,Japan,2.7,Bairoch 1982
+1928,Japan,3.3,Bairoch 1982
+1938,Japan,5.2,Bairoch 1982
+1953,Japan,2.9,Bairoch 1982
+1963,Japan,5.1,Bairoch 1982
+1973,Japan,8.8,Bairoch 1982
+1980,Japan,9.1,Bairoch 1982
+1997,Japan,17.4,World Bank NV.IND.MANF.CD
+1998,Japan,15.8,World Bank NV.IND.MANF.CD
+1999,Japan,17.0,World Bank NV.IND.MANF.CD
+2000,Japan,17.9,World Bank NV.IND.MANF.CD
+2001,Japan,16.0,World Bank NV.IND.MANF.CD
+2002,Japan,14.8,World Bank NV.IND.MANF.CD
+2003,Japan,14.4,World Bank NV.IND.MANF.CD
+2004,Japan,14.1,World Bank NV.IND.MANF.CD
+2005,Japan,13.1,World Bank NV.IND.MANF.CD
+2006,Japan,11.6,World Bank NV.IND.MANF.CD
+2007,Japan,10.5,World Bank NV.IND.MANF.CD
+2008,Japan,10.6,World Bank NV.IND.MANF.CD
+2009,Japan,10.8,World Bank NV.IND.MANF.CD
+2010,Japan,11.4,World Bank NV.IND.MANF.CD
+2011,Japan,10.3,World Bank NV.IND.MANF.CD
+2012,Japan,10.2,World Bank NV.IND.MANF.CD
+2013,Japan,8.1,World Bank NV.IND.MANF.CD
+2014,Japan,7.5,World Bank NV.IND.MANF.CD
+2015,Japan,7.4,World Bank NV.IND.MANF.CD
+2016,Japan,8.2,World Bank NV.IND.MANF.CD
+2017,Japan,7.7,World Bank NV.IND.MANF.CD
+2018,Japan,7.4,World Bank NV.IND.MANF.CD
+2019,Japan,7.5,World Bank NV.IND.MANF.CD
+2020,Japan,7.5,World Bank NV.IND.MANF.CD
+2021,Japan,6.4,World Bank NV.IND.MANF.CD
+2022,Japan,5.1,World Bank NV.IND.MANF.CD
+2023,Japan,5.1,World Bank NV.IND.MANF.CD
+2024,Japan,4.6,World Bank NV.IND.MANF.CD
+1750,United Kingdom,1.9,Bairoch 1982
+1800,United Kingdom,4.3,Bairoch 1982
+1830,United Kingdom,9.5,Bairoch 1982
+1860,United Kingdom,19.9,Bairoch 1982
+1880,United Kingdom,22.9,Bairoch 1982
+1900,United Kingdom,18.5,Bairoch 1982
+1913,United Kingdom,13.6,Bairoch 1982
+1928,United Kingdom,9.9,Bairoch 1982
+1938,United Kingdom,10.7,Bairoch 1982
+1953,United Kingdom,8.4,Bairoch 1982
+1963,United Kingdom,6.4,Bairoch 1982
+1973,United Kingdom,4.9,Bairoch 1982
+1980,United Kingdom,4.0,Bairoch 1982
+1997,United Kingdom,3.8,World Bank NV.IND.MANF.CD
+1998,United Kingdom,4.0,World Bank NV.IND.MANF.CD
+1999,United Kingdom,3.8,World Bank NV.IND.MANF.CD
+2000,United Kingdom,3.6,World Bank NV.IND.MANF.CD
+2001,United Kingdom,3.5,World Bank NV.IND.MANF.CD
+2002,United Kingdom,3.6,World Bank NV.IND.MANF.CD
+2003,United Kingdom,3.6,World Bank NV.IND.MANF.CD
+2004,United Kingdom,3.6,World Bank NV.IND.MANF.CD
+2005,United Kingdom,3.4,World Bank NV.IND.MANF.CD
+2006,United Kingdom,3.2,World Bank NV.IND.MANF.CD
+2007,United Kingdom,3.1,World Bank NV.IND.MANF.CD
+2008,United Kingdom,2.7,World Bank NV.IND.MANF.CD
+2009,United Kingdom,2.4,World Bank NV.IND.MANF.CD
+2010,United Kingdom,2.2,World Bank NV.IND.MANF.CD
+2011,United Kingdom,2.1,World Bank NV.IND.MANF.CD
+2012,United Kingdom,2.1,World Bank NV.IND.MANF.CD
+2013,United Kingdom,2.1,World Bank NV.IND.MANF.CD
+2014,United Kingdom,2.2,World Bank NV.IND.MANF.CD
+2015,United Kingdom,2.2,World Bank NV.IND.MANF.CD
+2016,United Kingdom,1.9,World Bank NV.IND.MANF.CD
+2017,United Kingdom,1.8,World Bank NV.IND.MANF.CD
+2018,United Kingdom,1.8,World Bank NV.IND.MANF.CD
+2019,United Kingdom,1.8,World Bank NV.IND.MANF.CD
+2020,United Kingdom,1.7,World Bank NV.IND.MANF.CD
+2021,United Kingdom,1.7,World Bank NV.IND.MANF.CD
+2022,United Kingdom,1.5,World Bank NV.IND.MANF.CD
+2023,United Kingdom,1.6,World Bank NV.IND.MANF.CD
+2024,United Kingdom,1.7,World Bank NV.IND.MANF.CD
+1750,United States,0.1,Bairoch 1982
+1800,United States,0.8,Bairoch 1982
+1830,United States,2.4,Bairoch 1982
+1860,United States,7.2,Bairoch 1982
+1880,United States,14.7,Bairoch 1982
+1900,United States,23.6,Bairoch 1982
+1913,United States,32.0,Bairoch 1982
+1928,United States,39.3,Bairoch 1982
+1938,United States,31.4,Bairoch 1982
+1953,United States,44.7,Bairoch 1982
+1963,United States,35.1,Bairoch 1982
+1973,United States,33.0,Bairoch 1982
+1980,United States,31.5,Bairoch 1982
+1997,United States,22.4,World Bank NV.IND.MANF.CD
+1998,United States,23.9,World Bank NV.IND.MANF.CD
+1999,United States,24.4,World Bank NV.IND.MANF.CD
+2000,United States,24.7,World Bank NV.IND.MANF.CD
+2001,United States,25.1,World Bank NV.IND.MANF.CD
+2002,United States,24.8,World Bank NV.IND.MANF.CD
+2003,United States,23.2,World Bank NV.IND.MANF.CD
+2004,United States,21.9,World Bank NV.IND.MANF.CD
+2005,United States,21.5,World Bank NV.IND.MANF.CD
+2006,United States,21.1,World Bank NV.IND.MANF.CD
+2007,United States,19.3,World Bank NV.IND.MANF.CD
+2008,United States,17.4,World Bank NV.IND.MANF.CD
+2009,United States,17.9,World Bank NV.IND.MANF.CD
+2010,United States,16.6,World Bank NV.IND.MANF.CD
+2011,United States,15.5,World Bank NV.IND.MANF.CD
+2012,United States,15.6,World Bank NV.IND.MANF.CD
+2013,United States,15.8,World Bank NV.IND.MANF.CD
+2014,United States,15.6,World Bank NV.IND.MANF.CD
+2015,United States,16.7,World Bank NV.IND.MANF.CD
+2016,United States,16.4,World Bank NV.IND.MANF.CD
+2017,United States,15.9,World Bank NV.IND.MANF.CD
+2018,United States,15.9,World Bank NV.IND.MANF.CD
+2019,United States,16.1,World Bank NV.IND.MANF.CD
+2020,United States,15.8,World Bank NV.IND.MANF.CD
+2021,United States,15.0,World Bank NV.IND.MANF.CD
+2022,United States,16.4,World Bank NV.IND.MANF.CD
+2023,United States,17.0,World Bank NV.IND.MANF.CD
+2024,United States,17.0,World Bank NV.IND.MANF.CD
