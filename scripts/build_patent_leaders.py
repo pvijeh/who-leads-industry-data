@@ -13,6 +13,16 @@ sys.path.insert(0, os.path.dirname(__file__))
 from build_export_leaders import region
 
 d = pd.read_csv("raw/oecd_ip5_families_by_wipo_field.csv", low_memory=False)
+
+# All fields together: each country's share of the world total.
+t = d[d.WIPO == "_T"].pivot(index="TIME_PERIOD", columns="REF_AREA", values="OBS_VALUE")
+names = {"USA": "United States", "CHN": "China", "JPN": "Japan", "DEU": "Germany", "KOR": "South Korea",
+         "EU27_2020": "European Union (27)"}
+tot = (t[list(names)].div(t.W, axis=0) * 100).round(1).rename(columns=names)
+tot.index.name = "year"
+tot.reset_index().melt("year", var_name="country", value_name="share_pct").to_csv(
+    "data/patent_family_share_all_fields.csv", index=False)
+
 d = d[~d.REF_AREA.isin(["W", "OECD", "EU27_2020"]) & (d.WIPO != "_T")]
 d = d.rename(columns={"TIME_PERIOD": "year", "REF_AREA": "iso3", "WIPO": "wipo_field", "OBS_VALUE": "families"})
 d = d[["year", "wipo_field", "iso3", "families"]].sort_values(["year", "wipo_field", "families"], ascending=[True, True, False])

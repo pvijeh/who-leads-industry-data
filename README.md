@@ -62,6 +62,7 @@ For a measure closer to research, `data/aspi_critical_technology_leads.csv` reco
 | `data/products_led_by_complexity.csv` | The same count, split into four equal groups of products from simplest to most complex to make |
 | `data/patent_fields_led_by_year.csv` | Technology fields led per year, of 35, by group |
 | `data/top_patenting_country_by_field_year.csv` | One row per field and year: leading country, runner-up, family counts |
+| `data/patent_family_share_all_fields.csv` | Share of all IP5 patent families per year for the US, China, Japan, Germany, South Korea and the EU |
 | `data/patent_family_share_by_field_year.csv` | Share of IP5 patent families per field and year for the US, China, Japan, Germany and South Korea |
 | `data/bairoch_1982_manufacturing_shares.csv` | Share of world manufacturing output, 1750 to 1980, typed in from Bairoch (1982), Tables 10 and 13 |
 | `data/manufacturing_share_1750_2024.csv` | Bairoch to 1980, then World Bank manufacturing value added from the first year each country has data |
