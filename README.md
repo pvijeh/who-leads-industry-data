@@ -29,6 +29,7 @@ Each number is a count of manufactured products for which a country in that grou
 
 - It measures exports, not invention. A country can be the top exporter of a product that was designed elsewhere, and assembled from imported parts. The export value is the gross value of the shipment, not the value added in the country.
 - A country that makes a lot for its own market and exports little (the United States in many products) scores low.
+- Three of the 516 manufactured products have no recorded trade before 1976, so the totals for 1962 to 1975 are 513.
 - All 516 products count the same, whether the world trades $1 billion of it or $1 trillion. `world_exports_usd` is in the product-level file for anyone who wants to weight.
 - Exports are valued in US dollars, so the count moves with exchange rates. The US led 164 products in 2000 and 63 in 2004; 71 of those 164 went to a European country, mostly Germany, often in products where the two were close. The dollar was strong in 2000 and 2001 and fell against the euro after that, which is the likely cause, though this repo does not test it. Read the long trend, not single years.
 - Trade data before the 1980s is thinner for China and for the Soviet bloc.
